@@ -20,20 +20,28 @@ The MSC Data Services Platform will be the foundation for the service channels o
 
 ## Project team
 
-- Vartan Soulakian: 
+- Vartan Soulakian: project lead
 - Tom Kralidis: architect/lead developer
 - Ingrid Wong: project management/coordination
-- Jesse Sitras: 
+- Jesse Sitras: policy analyst
+- Jean-Marc Chouinard: advisor
 
 ## Project board/sponsors
 
-- MSC senior management
+- MSC senior management 
 
 # Project goal
+
+The goal of this project is to re-architect and prototype solution for a cloud-ready, open source, user-accessible data exploitation platform that will host the MSC's vast volume of data and derived products. 
 
 # Clients and Benefits
 
 ## Clients
+
+- Government of Canada Departments
+- Private sector
+- Academia
+- General public
 
 ## Benefits
 
