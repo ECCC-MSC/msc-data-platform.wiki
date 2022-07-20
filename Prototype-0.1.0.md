@@ -6,7 +6,7 @@ MSC Data Platform 0.1.0 Project Charter
 
 # Description
 
-The Meteorological Service of Canada (MSC) Data Services Platform initiative is to re-architect and build modern, digital, integrated data management components to provide the level of accessibility that Canadians and their institutions require for weather and climate data information services. This project is to develop and implement a cloud-ready, user-accessible data exploitation platform that will host MSC's vast volume of data and derived products. 
+The Meteorological Service of Canada (MSC) Data Services Platform initiative is to re-architect and build modern, digital, integrated data management components to provide the level of accessibility, scalability, discovery, and analysis-ready that Canadians and their institutions require for weather and climate data information services. This project is to develop and implement a cloud-ready, user-accessible data exploitation platform that will host MSC's vast volume of data and derived products. 
 
 Guided by the Government of Canada's Data Strategy Roadmap and Treasury Board's Policy on Service and Digital, MSC will transform, become more agile, and feed modernized dissemination channels to reach more Canadians. In turn, this ensure the MSC better meets user needs and makes more data and products available to support the digital economy and generate benefits for Canada. 
 
