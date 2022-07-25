@@ -35,7 +35,7 @@ The MSC Data Services Platform will be the foundation for the service channels o
   - (Director General, Policy, Planning and Partnerships Directorate - PPP)
   - Russ White (Director General, Prediction Services Directorate - PSD)
 - MSC IT Directors Committee 
-  - Richard Hogue (Director, National Prediction Development, CCMEP)
+  - Richard Hogue (Executive Director, National Prediction Development, CCMEP)
   - Christopher Linklater (Director, Monitoring Strategies and Data Services - MSDS, MDSD)
   - Ken Macdonald (Executive Director, National Programs and Business Development, PSD)
   - Mario Ouellet (Director, Forecast Systems Integration & Innovation - FSII, CCMEP)
