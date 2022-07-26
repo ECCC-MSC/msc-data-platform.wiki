@@ -132,6 +132,7 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
   - Design documentation
   - Execution plan
   - Operations and maintenance plan
+  - Risks and issues log
 
 # Milestones and Timelines
 | Milestone  |Delivery Date |Description |
@@ -154,7 +155,4 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
 
 # Project Control
 - Weekly project team meetings
-- Project control documents
-  - Project Charter
-  - Project Management Plan
-  - Risks and issues tracking log 
+- Milestones and timelines
