@@ -122,10 +122,9 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
 4. Standards to comply to
 
 # Risks and Issues
-1. Capacity to develop and deliver critical components of the MSC Data Services Platform in terms of highly qualified personnel, specialized systems and engagement with key partners (i.e. CSFB and SSC). 
-2. Interdependencies of various directorates, competing priorities
-3. Procurement uncertainties (i.e. cloud purchases)
-4. Credibility of data infrastructure
+1. Capacity to develop and deliver critical components of the platform in terms of highly qualified personnel, specialized systems and engagement with key partners (i.e. CSFB and SSC) / Interdependencies of various directorates, competing priorities
+2. Procurement uncertainties (i.e. cloud purchases)
+3. Credibility of data infrastructure
 
 # Project Deliverables
 - msc-data-platform 0.1.0 release
@@ -153,4 +152,8 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
 |documenattion|TBD|TBD|
 
 # Project Control
-- Weekly project meetings
+- Weekly project team meetings
+- Project control documents
+  - Project Charter
+  - Project Management Plan
+  - Risks and issues tracking log 
