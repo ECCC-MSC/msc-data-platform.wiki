@@ -1,14 +1,13 @@
 #  msc-data-platform 0.1.0 Project Charter
 
 # Name
-
 MSC Data Platform 0.1.0 Project Charter
 
 # Description
 
 The Meteorological Service of Canada (MSC) Data Services Platform initiative is to re-architect and build modern, digital, integrated data management components to provide the level of accessibility, scalability, discovery, and analysis-ready that Canadians and their institutions require for weather and climate data information services. This project is to develop and implement a cloud-ready, user-accessible data exploitation platform that will host MSC's vast volume of data and derived products. 
 
-This initiative will directly support ECCC's Digital Roadmap (2022-2027), particularly through the development of a Digital Earth pathfinder under the department's vision to be a data driven organization. Guided by the Government of Canada's Data Strategy Roadmap and Treasury Board's Policy on Service and Digital, MSC will transform, become more agile, and feed modernized dissemination channels to reach more Canadians. In turn, this ensure the MSC better meets user needs and makes more data and products available to support the digital economy and generate benefits for Canada. 
+This initiative will directly support ECCC's Digital Roadmap (2022-2027), particularly through the development of a Digital Earth pathfinder under the department's vision to be a data driven organization. Guided by the Government of Canada's [Data Strategy Roadmap](https://www.canada.ca/en/privy-council/corporate/clerk/publications/data-strategy.html) and Treasury Board's [Policy on Service and Digital](https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603), MSC will transform, become more agile, and feed modernized dissemination channels to reach more Canadians. In turn, this ensure the MSC better meets user needs and makes more data and products available to support the digital economy and generate benefits for Canada. 
 
 # Value Proposition
 
@@ -18,43 +17,62 @@ The MSC Data Services Platform will be the foundation for the service channels o
 
 # Governance
 
-## Project Team
+## Project Team 
 
-- Vartan Soulakian: Project Lead
-- Tom Kralidis: Architect/Lead Developer
-- Ingrid Wong: Project Management/Coordination
-- Jesse Sitras: Policy Analyst
-- Jean-Marc Chouinard: Advisor/Consultant
+### Project management committee
+- Members and roles
+  - Vartan Soulakian: Project Lead
+  - Tom Kralidis: Architect/Lead Developer
+  - Ingrid Wong: Project Management/Coordination
+  - Jesse Sitras: Policy Analyst
+  - Jean-Marc Chouinard: Advisor/Consultant
+  - CSFB Architect
+  - SSC Contact
 
-## Project Board/Sponsors
+### Project implementation team
+- Members
+  - Tom Kralidis: Lead
+
+## Project Boards/Sponsors
 
 - Project Sponsor: Diane Campbell (Assistant Deputy Minister, MSC)
-- Project Board: MSC senior management 
+
+### Project DG-Level Committee
+- Members
   - Veronique Bouchet (Director General, Canadian Centre for Meteorological and Environmental Prediction - CCMEP)
   - David Harper (Director General, Monitoring and Data Services Directorate - MDSD)
-  - (Director General, Policy, Planning and Partnerships Directorate - PPP)
   - Russ White (Director General, Prediction Services Directorate - PSD)
-- MSC IT Directors Committee 
+  - (Director General, Policy, Planning and Partnerships Directorate - PPP)
+- Meeting frequency: Bi-annual
+
+### MSC Weather and Environmental Services (WES) IT Directors Committee
+- Members
   - Richard Hogue (Executive Director, National Prediction Development, CCMEP)
   - Christopher Linklater (Director, Monitoring Strategies and Data Services - MSDS, MDSD)
-  - Ken Macdonald (Executive Director, National Programs and Business Development, PSD)
+  - Ken Macdonald (Executive Director, National Programs and Business Development - NPBD, PSD)
   - Mario Ouellet (Director, Forecast Systems Integration & Innovation - FSII, CCMEP)
+  - Susan Wild (Director, Applied Science Applications Division, Business Applications and Solutions Directorate - BASD, Corporate Services and Finance Branch - CSFB)
+  - Charles Schwartz (Director, Advanced Computing and Data Systems, Shared Services Canada - SSC)
+  - Moses Iziomon (Director, Branch Planning and Operations, Science and Technology Branch - STB)
+- Meeting frequency: Monthly or quarterly
+
+### Other working-level groups to be defined
 
 # Project Goal
-
 The goal of this project is to re-architect and prototype solution for a cloud-ready, open source, user-accessible data exploitation platform that will host the MSC's vast volume of data and derived products. 
 
 # Clients and Benefits
 
 ## Clients
-
 - Government of Canada Departments
+  - Top user examples: Natural Resources Canada (NRCan), Fisheries and Oceans Canada (DFO), Health Canada, Department of National Defence (DND)
+  - Government websites examples: [climatedata.ca](https://climatedata.ca/), [geo.ca](https://geo.ca/)
 - Private sector
+  - Top user examples: Secondary weather services (i.e. 
 - Academia
 - General public
 
 ## Benefits
-
 - From access to independent, fixed, limiting computing facilities to a shared, scalable, powerful computing infrastructure
 - From individually downloading and processing data to direct access to Analysis-Ready Data (ARD) 
 - From independent, duplicative data storage to commonly accessible, streamlined storage capacity
@@ -65,32 +83,45 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
 
 # Scope
 ## In
-- TBD
+- Meteorological Service of Canada open data (full list of data available [here](https://eccc-msc.github.io/open-data/msc-data/readme_en/))
+  - Weather alerts and public forecasts
+  - Observations
+  - Numerical weather and environmental prediction forecasts (atmosphere, water, ocean and ice)
+  - Climate data
+  - Other data (i.e. Air Quality Health Index observations and forecasts)
+
 ## Out
 - TBD
 
 # Stakeholders
-
-- MSC Data Stewards
-  - CCMEP
-  - MDSD
-  - PSD
-- BASD, CSFB
-- SSC
+- Government of Canada: Main user of data
+- MSC
+  - CCMEP: Data stewards, infrastructure developers
+  - MDSD: Data stewards
+  - PSD: Data stewards, meteorologists
+- BASD, CSFB: Business owner
+- SSC: Infrastructure provider
 
 # Assumptions and Constraints
+
 ## Assumptions
-- TBD
+- This is a prototyping project
+- Reuse as much existing resources as possible within the MSC pipeline (i.e. software and service systems developed through other projects such as the Information Pool and the DMS)
+- The day-to-day business to generate data in MSC are available that the project receives data feed in order to put together the data cube
+- Data is curated and managed by data stewards, business owners of the data can be contacted and are ready to collaborate
 
 ## Constraints
-- TBD
-
-- TBD
+- Personnel
+- Time
+- Funding
+- Standards to comply to
 
 # Risks and Issues
+- Interdependencies of various directorates, competing priorities
+- Procurement uncertainties (i.e. cloud purchases)
+- Credibility of data infrastructure
 
 # Project Deliverables
-
 - msc-data-platform 0.1.0 release
 - Project control documents
   - Design documentation
@@ -98,7 +129,6 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
   - Operations and maintenance plan
 
 # Milestones and Timelines
-
 | Milestone  |Delivery Date |Description |
 |---|---|---|
 |Design|YYYY-MM-DD|design documentataion|
@@ -109,7 +139,6 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
 |Retrospection/closure|YYYY-MM-DD|project retrospection|
 
 # Resource Estimates
-
 |Role|Name(s)|Level of Effort|
 |---|---|---|
 |project leads|TBD|TBD|
