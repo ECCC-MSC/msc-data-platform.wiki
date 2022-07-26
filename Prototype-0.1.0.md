@@ -137,7 +137,7 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
 # Milestones and Timelines
 | Milestone  |Delivery Date |Description |
 |---|---|---|
-|Options analysis|YYYY-MM-DD|analysis report|
+|Options analysis|YYYY-MM-DD|options identification and selection|
 |Design|YYYY-MM-DD|design documentataion|
 |Implementation|YYYY-MM-DD|tooling|
 |Testing|YYYY-MM-DD|testing/validation,execution plan|
