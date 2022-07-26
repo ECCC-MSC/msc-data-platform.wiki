@@ -136,20 +136,21 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
 # Milestones and Timelines
 | Milestone  |Delivery Date |Description |
 |---|---|---|
+|Options analysis|YYYY-MM-DD|analysis report|
 |Design|YYYY-MM-DD|design documentataion|
 |Implementation|YYYY-MM-DD|tooling|
 |Testing|YYYY-MM-DD|testing/validation,execution plan|
 |Deployment|YYYY-MM-DD|operations and maintenance plan|
-|Documentation|YYYY-MM-DD|project documentation   |
+|Documentation|YYYY-MM-DD|project documentation|
 |Retrospection/closure|YYYY-MM-DD|project retrospection|
 
 # Resource Estimates
 |Role|Name(s)|Level of Effort|
 |---|---|---|
-|project leads|TBD|TBD|
-|implementation/tooling|TBD|TBD|
-|testing|TBD|TBD|
-|documenattion|TBD|TBD|
+|Project leads|TBD|TBD|
+|Implementation/tooling|TBD|TBD|
+|Testing|TBD|TBD|
+|Documenattion|TBD|TBD|
 
 # Project Control
 - Weekly project team meetings
