@@ -19,33 +19,39 @@ The MSC Data Services Platform will be the foundation for the service channels o
 
 ## Project Team 
 
-### Project management committee
+### Project Management Committee
+The Project Management Committee (a.k.a. project core team), a multidisciplinary and inter-departmental team led by the Project Lead, will be responsible for the overall coordination and management of the project and will act in an advisory capacity to the Project Lead.
 - Members and roles
   - Vartan Soulakian: Project Lead
   - Tom Kralidis: Architect/Lead Developer
   - Ingrid Wong: Project Management/Coordination
   - Jesse Sitras: Policy Analyst
   - Jean-Marc Chouinard: Advisor/Consultant
-  - CSFB Architect
+  - Bogdan Capruciu: CSFB Architect
   - SSC Contact
 
-### Project implementation team
+### Project Implementation Team
+The Project Implementation Team, led by the Lead Developer, will be responsible for the prototype development of the project.
 - Members
-  - Tom Kralidis: Lead
+  - Tom Kralidis: Lead Developer
+  - Developers
 
 ## Project Boards/Sponsors
 
 - Project Sponsor: Diane Campbell (Assistant Deputy Minister, MSC)
 
 ### Project DG-Level Committee
+Will be established to ensure corporate challenge, oversight of the project and to provide advice to the Project Director General/Sponsor.
+- Meeting frequency: Bi-annual
 - Members
   - Veronique Bouchet (Director General, Canadian Centre for Meteorological and Environmental Prediction - CCMEP)
   - David Harper (Director General, Monitoring and Data Services Directorate - MDSD)
   - Russ White (Director General, Prediction Services Directorate - PSD)
   - (Director General, Policy, Planning and Partnerships Directorate - PPP)
-- Meeting frequency: Bi-annual
 
 ### MSC Weather and Environmental Services (WES) IT Directors Committee
+Provide support to the Project Lead to coordinate and integrate activities of key stakeholders from ECCC, CSFB, SSC, and STB that directly contribute to the project delivery.
+- Meeting frequency: Monthly or quarterly
 - Members
   - Richard Hogue (Executive Director, National Prediction Development, CCMEP)
   - Christopher Linklater (Director, Monitoring Strategies and Data Services - MSDS, MDSD)
@@ -54,7 +60,6 @@ The MSC Data Services Platform will be the foundation for the service channels o
   - Susan Wild (Director, Applied Science Applications Division, Business Applications and Solutions Directorate - BASD, Corporate Services and Finance Branch - CSFB)
   - Charles Schwartz (Director, Advanced Computing and Data Systems, Shared Services Canada - SSC)
   - Moses Iziomon (Director, Branch Planning and Operations, Science and Technology Branch - STB)
-- Meeting frequency: Monthly or quarterly
 
 ### Other working-level groups to be defined
 
@@ -94,9 +99,9 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
 - TBD
 
 # Stakeholders
-- Government of Canada: Main user of data
+- Government of Canada: Main user
 - MSC
-  - CCMEP: Data stewards, infrastructure developers
+  - CCMEP: Data stewards, architect/infrastructure developers
   - MDSD: Data stewards
   - PSD: Data stewards, meteorologists
 - BASD, CSFB: Business owner
@@ -105,21 +110,22 @@ The goal of this project is to re-architect and prototype solution for a cloud-r
 # Assumptions and Constraints
 
 ## Assumptions
-- This is a prototyping project
-- Reuse as much existing resources as possible within the MSC pipeline (i.e. software and service systems developed through other projects such as the Information Pool and the DMS)
-- The day-to-day business to generate data in MSC are available that the project receives data feed in order to put together the data cube
-- Data is curated and managed by data stewards, business owners of the data can be contacted and are ready to collaborate
+1. This is a prototyping project
+2. Reuse as much existing resources as possible within the MSC pipeline (i.e. software and service systems developed through other projects such as the Information Pool and the DMS)
+3. The day-to-day business to generate data in MSC are available that the project receives data feed in order to put together the data cube
+4. Data is curated and managed by data stewards, business owners of the data can be contacted and are ready to collaborate
 
 ## Constraints
-- Personnel
-- Time
-- Funding
-- Standards to comply to
+1. Personnel
+2. Time
+3. Funding
+4. Standards to comply to
 
 # Risks and Issues
-- Interdependencies of various directorates, competing priorities
-- Procurement uncertainties (i.e. cloud purchases)
-- Credibility of data infrastructure
+1. Capacity to develop and deliver critical components of the MSC Data Services Platform in terms of highly qualified personnel, specialized systems and engagement with key partners (i.e. CSFB and SSC). 
+2. Interdependencies of various directorates, competing priorities
+3. Procurement uncertainties (i.e. cloud purchases)
+4. Credibility of data infrastructure
 
 # Project Deliverables
 - msc-data-platform 0.1.0 release
