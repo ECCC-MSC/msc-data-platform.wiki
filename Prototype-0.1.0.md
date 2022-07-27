@@ -90,12 +90,15 @@ The goal of this project is to architect and prototype a capability for a cloud-
 
 # Scope
 ## In
+### Data
 - Meteorological Service of Canada open data (full list of data available [here](https://eccc-msc.github.io/open-data/msc-data/readme_en/))
   - Weather alerts and public forecasts
   - Observations
   - Numerical weather and environmental prediction forecasts (atmosphere, water, ocean and ice)
   - Climate data
   - Other data (i.e. Air Quality Health Index observations and forecasts)
+
+Note: it is desirable to have a breadth of data with less retention to demonstrate heterogeneity.
 
 ## Out
 - TBD
