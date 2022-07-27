@@ -9,11 +9,13 @@ The Meteorological Service of Canada (MSC) Data Services Platform initiative is 
 
 This initiative will directly support ECCC's Digital Roadmap (2022-2027), particularly through the development of a Digital Earth pathfinder under the department's vision to be a data driven organization. Guided by the Government of Canada's [Data Strategy Roadmap](https://www.canada.ca/en/privy-council/corporate/clerk/publications/data-strategy.html) and Treasury Board's [Policy on Service and Digital](https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603), MSC will transform, become more agile, and feed modernized dissemination channels to reach more Canadians. In turn, this ensure the MSC better meets user needs and makes more data and products available to support the digital economy and generate benefits for Canada. 
 
-# Value Proposition
-
 The organic growth over time of MSC's data architecture, systems, applications, and services has resulted in gaps and siloed work in data retention and archiving systems, metadata management, and quality control systems. MSC's current data dissemination channels comprise a contrasting mix of technologies supported by an information architecture that has been added to and modified in an incremental manner over the years to meet new requirements as they emerged, leading to independent, duplicative, fixed, and limited infrastructures. Additionally, majority of MSC services and products have been available for many years, yet many have not yet adopted low barrier, user-driven approaches aimed at meeting evolving client needs. 
 
-The MSC Data Services Platform will be the foundation for the service channels operated by and collaboratively within MSC, where computing and data storage infrastructures and processes will be commonly accessible and streamlined. It will include an agile delivery of services, such as data discovery/access/processing, analytics, visualization, digital service, on-demand analyses and products, and combining forecasts with impact. It will be the environment where users would be able to have advanced data needs fulfilled. Lastly, it will maximize the utility of the data MSC monitors and manages. 
+# Value Proposition
+
+The MSC Data Services Platform will be the foundation for the service channels operated by and collaboratively within MSC, where computing and data storage infrastructures and processes will be commonly accessible and streamlined. It will include an agile delivery of services, such as data discovery/access/processing, analytics, visualization, digital service, on-demand analyses and products, and combining forecasts with impact. It will be the environment where users would be able to have advanced data needs fulfilled. Lastly, it will maximize the utility of the data MSC monitors and manages.
+
+Key areas of innovation will include: a) implementation of Analysis Ready Data (ARD) in the development of the "MSC Open Data Cube" b) agile scalability and abstraction of infrastructure in support of on premises or cloud deployment capabilities c) a scalable research environment for workflow and collaboration.
 
 # Governance
 
@@ -23,7 +25,7 @@ The MSC Data Services Platform will be the foundation for the service channels o
 The Project Management Committee (a.k.a. project core team), a multidisciplinary and inter-departmental team led by the Project Lead, will be responsible for the overall coordination and management of the project and will act in an advisory capacity to the Project Lead.
 - Members and roles
   - Vartan Soulakian: Project Lead
-  - Tom Kralidis: Architect/Lead Developer
+  - Tom Kralidis: Senior Geospatial Architect/Lead Developer
   - Ingrid Wong: Project Management/Coordination
   - Jesse Sitras: Policy Analyst
   - Jean-Marc Chouinard: Advisor/Consultant
@@ -31,7 +33,7 @@ The Project Management Committee (a.k.a. project core team), a multidisciplinary
   - SSC Contact
 
 ### Project Implementation Team
-The Project Implementation Team, led by the Lead Developer, will be responsible for the prototype development of the project.
+The Project Implementation Team, led by the Senior Geospatial Architect, will be responsible for the prototype development of the project.
 - Members
   - Tom Kralidis: Lead Developer
   - Developers
@@ -64,7 +66,7 @@ Provide support to the Project Lead to coordinate and integrate activities of ke
 ### Other working-level groups to be defined
 
 # Project Goal
-The goal of this project is to re-architect and prototype solution for a cloud-ready, open source, user-accessible data exploitation platform that will host the MSC's vast volume of data and derived products. 
+The goal of this project is to architect and prototype a capability for a cloud-native, free and open source, user-accessible data exploitation platform that will host the MSC's vast volume of data and derived products. 
 
 # Clients and Benefits
 
