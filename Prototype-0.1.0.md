@@ -30,13 +30,13 @@ The Project Management Committee (a.k.a. project core team), a multidisciplinary
   - Jesse Sitras: Policy Analyst
   - Jean-Marc Chouinard: Advisor/Consultant
   - Bogdan Capruciu: CSFB Architect
-  - SSC Contact
+  - Fabien Tivolle & : SSC Contact
 
 ### Project Implementation Team
 The Project Implementation Team, led by the Senior Geospatial Architect, will be responsible for the prototype development of the project.
 - Members
   - Tom Kralidis
-  - Developers
+  - Developers (5 FTEs)
 
 ## Project Boards/Sponsors
 
@@ -105,11 +105,11 @@ Note: it is desirable to have a breadth of data with less retention to demonstra
 
 # Stakeholders
 - Government of Canada: Main user
-- MSC
+- MSC: Business owner
   - CCMEP: Data stewards, architect/infrastructure developers
   - MDSD: Data stewards
   - PSD: Data stewards, meteorologists
-- BASD, CSFB: Business owner
+- CIO, BASD, CSFB: IM/IT and architecture support/provider
 - SSC: Infrastructure provider
 
 # Assumptions and Constraints
