@@ -27,10 +27,10 @@ The Project Management Committee (a.k.a. project core team), a multidisciplinary
   - Vartan Soulakian: Project Lead
   - Tom Kralidis: Senior Geospatial Architect/Lead Developer
   - Ingrid Wong: Project Management/Coordination
-  - Jesse Sitras: Policy Analyst
   - Jean-Marc Chouinard: Advisor/Consultant
+  - Jesse Sitras: Policy Analyst
   - Bogdan Capruciu: CSFB Architect
-  - Fabien Tivolle & : SSC Contact
+  - Etienne Fontaine & Fabien Tivolle: SSC Contact
 
 ### Project Implementation Team
 The Project Implementation Team, led by the Senior Geospatial Architect, will be responsible for the prototype development of the project.
