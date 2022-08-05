@@ -30,7 +30,7 @@ The Project Management Committee (a.k.a. project core team), a multidisciplinary
   - Jean-Marc Chouinard: Advisor/Consultant
   - Jesse Sitras: Policy Analyst
   - Bogdan Capruciu: CSFB Architect
-  - Etienne Fontaine & Fabien Tivolle: SSC Contact
+  - Etienne Low-Decarie & Fabien Tivolle: SSC Contact
 
 ### Project Implementation Team
 The Project Implementation Team, led by the Senior Geospatial Architect, will be responsible for the prototype development of the project.
