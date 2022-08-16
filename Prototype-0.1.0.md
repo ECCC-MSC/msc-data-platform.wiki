@@ -15,7 +15,12 @@ The organic growth over time of MSC's data architecture, systems, applications, 
 
 The MSC Data Services Platform will be the foundation for the service channels operated by and collaboratively within MSC, where computing and data storage infrastructures and processes will be commonly accessible and streamlined. It will include an agile delivery of services, such as data discovery/access/processing, analytics, visualization, digital service, on-demand analyses and products, and combining forecasts with impact. It will be the environment where users would be able to have advanced data needs fulfilled. Lastly, it will maximize the utility of the data MSC monitors and manages.
 
-Key areas of innovation will include: a) implementation of the "bringing the user to the data" paradigm to lower the barrier to analysis for MSC/STB big data b) implementation of Analysis Ready Data (ARD) in the development of the "MSC Open Data Cube" c) agile scalability and abstraction of infrastructure in support of on premises or cloud deployment capabilities d) a scalable research environment providing collaborative analytics.
+Key areas of innovation will include:
+
+1. implementation of the "bringing the user to the data" paradigm to lower the barrier to analysis for MSC/STB big data
+2. implementation of Analysis Ready Data (ARD) in the development of the "MSC Open Data Cube"
+3. agile scalability and abstraction of infrastructure in support of on premises or cloud deployment capabilities
+4. a scalable research environment providing collaborative analytics
 
 # Governance
 
