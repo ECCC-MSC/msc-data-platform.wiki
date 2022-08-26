@@ -17,10 +17,10 @@ The MSC Data Services Platform will be the foundation for the service channels o
 
 Key areas of innovation will include:
 
-1. implementation of the "bringing the user to the data" paradigm to lower the barrier to analysis for MSC/STB big data
-2. implementation of Analysis Ready Data (ARD) in the development of the "MSC Open Data Cube"
-3. agile scalability and abstraction of infrastructure in support of on premises or cloud deployment capabilities
-4. a scalable research environment providing collaborative analytics
+1. Implementation of the "bringing the user to the data" paradigm to lower the barrier to analysis for MSC/STB big data.
+2. Implementation of Analysis Ready Data (ARD) in the development of the "MSC Open Data Cube".
+3. Agile scalability and abstraction of infrastructure in support of on premises or cloud deployment capabilities.
+4. A scalable research environment providing collaborative analytics.
 
 # Governance
 
@@ -34,7 +34,7 @@ The Project Management Committee (a.k.a. project core team), a multidisciplinary
   - Ingrid Wong: Project Management/Coordination
   - Jean-Marc Chouinard: Advisor/Consultant
   - Jesse Sitras: Policy Analyst
-  - Bogdan Capruciu: CSFB Architect
+  - Bogdan Capruciu: CSFB Business Architect
   - Etienne Low-Decarie & Fabien Tivolle: SSC Contact
 
 ### Project Implementation Team
