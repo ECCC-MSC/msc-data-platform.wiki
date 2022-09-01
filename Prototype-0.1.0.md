@@ -5,7 +5,7 @@ MSC Data Platform 0.1.0 Project Charter
 
 # Description
 
-The Meteorological Service of Canada (MSC) Data Services Platform initiative is to re-architect and build modern, digital, integrated data management components to provide the level of accessibility, scalability, discovery, and analysis-ready that Canadians and their institutions require for weather and climate data information services. This project is to develop and implement a cloud-ready, user-accessible data exploitation platform that will host MSC's vast volume of data and derived products. 
+The Meteorological Service of Canada (MSC) Data Services Platform initiative is to re-architect and build modern, digital, integrated data management components to provide the level of accessibility, scalability, discovery, and analysis-readiness that Canadians and their institutions require for weather and climate data information services. This project is to develop and implement a cloud-ready, user-accessible data exploitation platform that will host MSC's vast volume of data and derived products. 
 
 This initiative will directly support ECCC's Digital Roadmap (2022-2027), particularly through the development of a Digital Earth pathfinder under the department's vision to be a data driven organization. Guided by the Government of Canada's [Data Strategy Roadmap](https://www.canada.ca/en/privy-council/corporate/clerk/publications/data-strategy.html) and Treasury Board's [Policy on Service and Digital](https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32603), MSC will transform, become more agile, and feed modernized dissemination channels to reach more Canadians. In turn, this ensure the MSC better meets user needs and makes more data and products available to support the digital economy and generate benefits for Canada. 
 
@@ -56,8 +56,8 @@ Will be established to ensure corporate challenge, oversight of the project and 
   - Russ White (Director General, Prediction Services Directorate - PSD)
   - (Director General, Policy, Planning and Partnerships Directorate - PPP)
 
-### MSC Weather and Environmental Services (WES) IT Directors Committee
-Provide support to the Project Lead to coordinate and integrate activities of key stakeholders from ECCC, CSFB, SSC, and STB that directly contribute to the project delivery.
+### Weather Enterprise IT Directors Committee
+Provide support to the Project Lead to coordinate and integrate activities of key stakeholders from ECCC, CSFB, STB, and SSC that directly contribute to the project delivery.
 - Meeting frequency: Monthly or quarterly
 - Members
   - Richard Hogue (Executive Director, National Prediction Development, CCMEP)
@@ -65,8 +65,8 @@ Provide support to the Project Lead to coordinate and integrate activities of ke
   - Ken Macdonald (Executive Director, National Programs and Business Development - NPBD, PSD)
   - Mario Ouellet (Director, Forecast Systems Integration & Innovation - FSII, CCMEP)
   - Susan Wild (Director, Applied Science Applications Division, Business Applications and Solutions Directorate - BASD, Corporate Services and Finance Branch - CSFB)
-  - Charles Schwartz (Director, Advanced Computing and Data Systems, Shared Services Canada - SSC)
   - Moses Iziomon (Director, Branch Planning and Operations, Science and Technology Branch - STB)
+  - Charles Schwartz (Director, Advanced Computing and Data Systems, Shared Services Canada - SSC)
 
 ### Other working-level groups to be defined
 
