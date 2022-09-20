@@ -28,12 +28,13 @@ Key areas of innovation will include:
 
 ### Project Management Committee
 The Project Management Committee (a.k.a. project core team), a multidisciplinary and inter-departmental team led by the Project Lead, will be responsible for the overall coordination and management of the project and will act in an advisory capacity to the Project Lead.
-- Members and roles
+- Core members and roles
   - Vartan Soulakian: Project Lead
   - Tom Kralidis: Senior Geospatial Architect/Lead Developer
   - Ingrid Wong: Project Management/Coordination
   - Jean-Marc Chouinard: Advisor/Consultant
   - Jesse Sitras: Policy Analyst
+- Extended members and enablers
   - Bogdan Capruciu: CSFB Business Architect
   - Etienne Low-Decarie & Fabien Tivolle: SSC Contact
 
@@ -59,11 +60,12 @@ Will be established to ensure corporate challenge, oversight of the project and 
 ### Weather Enterprise IT Directors Committee
 Provide support to the Project Lead to coordinate and integrate activities of key stakeholders from ECCC, CSFB, STB, and SSC that directly contribute to the project delivery.
 - Meeting frequency: Monthly or quarterly
-- Members
+- Core MSC members
   - Richard Hogue (Executive Director, National Prediction Development, CCMEP)
   - Christopher Linklater (Director, Monitoring Strategies and Data Services - MSDS, MDSD)
   - Ken Macdonald (Executive Director, National Programs and Business Development - NPBD, PSD)
   - Mario Ouellet (Director, Forecast Systems Integration & Innovation - FSII, CCMEP)
+- Extended members and enablers
   - Susan Wild (Director, Applied Science Applications Division, Business Applications and Solutions Directorate - BASD, Corporate Services and Finance Branch - CSFB)
   - Moses Iziomon (Director, Branch Planning and Operations, Science and Technology Branch - STB)
   - Charles Schwartz (Director, Advanced Computing and Data Systems, Shared Services Canada - SSC)
