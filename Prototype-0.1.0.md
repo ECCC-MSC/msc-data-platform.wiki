@@ -32,11 +32,10 @@ The Project Management Committee (a.k.a. project core team), a multidisciplinary
   - Vartan Soulakian: Project Lead
   - Tom Kralidis: Senior Geospatial Architect/Lead Developer
   - Ingrid Wong: Project Management/Coordination
-  - Jean-Marc Chouinard: Advisor/Consultant
   - Jesse Sitras: Policy Analyst
 - Extended members and enablers
-  - Bogdan Capruciu: CSFB Business Architect
-  - Etienne Low-Decarie & Fabien Tivolle: SSC Contact
+  - CSFB Architects
+  - SSC Contact
 
 ### Project Implementation Team
 The Project Implementation Team, led by the Senior Geospatial Architect, will be responsible for the prototype development of the project.
@@ -55,13 +54,13 @@ Will be established to ensure corporate challenge, oversight of the project and 
   - Veronique Bouchet (Director General, Canadian Centre for Meteorological and Environmental Prediction - CCMEP)
   - David Harper (Director General, Monitoring and Data Services Directorate - MDSD)
   - Russ White (Director General, Prediction Services Directorate - PSD)
-  - (Director General, Policy, Planning and Partnerships Directorate - PPP)
+  - Doris Fortin (Director General, Policy, Planning and Partnerships Directorate - PPP)
 
 ### Weather Enterprise IT Directors Committee
 Provide support to the Project Lead to coordinate and integrate activities of key stakeholders from ECCC, CSFB, STB, and SSC that directly contribute to the project delivery.
 - Meeting frequency: Monthly or quarterly
 - Core MSC members
-  - Richard Hogue (Executive Director, National Prediction Development, CCMEP)
+  -  (Executive Director, National Prediction Development, CCMEP)
   - Christopher Linklater (Director, Monitoring Strategies and Data Services - MSDS, MDSD)
   - Ken Macdonald (Executive Director, National Programs and Business Development - NPBD, PSD)
   - Mario Ouellet (Director, Forecast Systems Integration & Innovation - FSII, CCMEP)
